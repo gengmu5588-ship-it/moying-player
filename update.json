@@ -1,12 +1,12 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "date": "2026-12-21",
-  "notes": "1. 启动页全新设计为「影院光晕」：红色柔光晕、双层呼吸光圈、胶片齿孔、金属圆环与红色播放三角、三点加载与推进条，采用纯 HTML/CSS 自适应任意窗口比例，修复原先竖版图片在 PC 横窗口被裁切错位的问题；PC 与移动端启动页统一；2. 版本升级至 1.2.5，同步云端最新安装包。",
+  "notes": "1. 修复暗黑模式下 Windows 顶部原生标题栏与窗口边框仍为白色的问题：主题切换时同步主进程原生标题栏深色模式，明亮/暗黑均正确匹配，并在启动时预读主题避免白色闪屏；2. 版本升级至 1.2.6，同步云端最新安装包。",
   "platforms": {
     "windows-x64": {
-      "url": "https://moiplayer.tbaosearch.asia/download/moying-player-setup-1.2.5.exe",
-      "size": 82602059,
-      "sha512": "7271cd496f4b8c665d0aa2e280db643534f59e98f2fa8f201c3365b6c0bc96b07854cf4807a618b1942bdead60430e1e128989000b5503fe54d3bf3b9ba2a10c"
+      "url": "https://moiplayer.tbaosearch.asia/download/moying-player-setup-1.2.6.exe",
+      "size": 82425769,
+      "sha512": "2be21672408b60d025dfb01d03362a195b8b048a7d01a1f1f301cba11783bf3313b4377a0a3fead368653ae4372767f614056f1578238f4996e5635816268398"
     }
   }
 }
