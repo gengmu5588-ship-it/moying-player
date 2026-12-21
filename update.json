@@ -1,12 +1,12 @@
 {
-  "version": "1.2.4",
-  "date": "2026-12-12",
-  "notes": "1. 悬浮模式新增画面缩放：鼠标滚轮以指针为锚点放大 / 缩小视频画面（1×–6×），放大后按住画面拖动可左右上下移动视频中心点，双击或控制条按钮一键复位，并显示当前倍率；2. 单视频播放页新增「悬浮播放」入口（延续当前进度），播放列表支持「列表悬浮播放」，悬浮态列表新增「本文件夹」页签可继续添加窗口；3. 版本升级至 1.2.4，同步云端最新安装包。",
+  "version": "1.2.5",
+  "date": "2026-12-21",
+  "notes": "1. 启动页全新设计为「影院光晕」：红色柔光晕、双层呼吸光圈、胶片齿孔、金属圆环与红色播放三角、三点加载与推进条，采用纯 HTML/CSS 自适应任意窗口比例，修复原先竖版图片在 PC 横窗口被裁切错位的问题；PC 与移动端启动页统一；2. 版本升级至 1.2.5，同步云端最新安装包。",
   "platforms": {
     "windows-x64": {
-      "url": "https://moiplayer.tbaosearch.asia/download/moying-player-setup-1.2.4.exe",
-      "size": 82600849,
-      "sha512": "04e32a270aca27bc48136dd2d82136680f4a5cf930f58afcb9fb44561f0686649274bb7ae28f538d0f2915008fd6e6bb67cb9facb82748a44038a8d3b651a9b4"
+      "url": "https://moiplayer.tbaosearch.asia/download/moying-player-setup-1.2.5.exe",
+      "size": 82602059,
+      "sha512": "7271cd496f4b8c665d0aa2e280db643534f59e98f2fa8f201c3365b6c0bc96b07854cf4807a618b1942bdead60430e1e128989000b5503fe54d3bf3b9ba2a10c"
     }
   }
 }
