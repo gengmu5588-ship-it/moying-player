@@ -1,12 +1,12 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "date": "2026-12-21",
-  "notes": "1. 修复暗黑模式下 Windows 顶部原生标题栏与窗口边框仍为白色的问题：主题切换时同步主进程原生标题栏深色模式，明亮/暗黑均正确匹配，并在启动时预读主题避免白色闪屏；2. 版本升级至 1.2.6，同步云端最新安装包。",
+  "notes": "1. 修复搜索框输入后右侧 × 无法点击清空的问题（空状态层遮挡搜索栏，已下移并放行指针）；2. 修复顶部「播放记忆」按钮开启后颜色不变的问题：开/关状态现在以琥珀色图标+底色区分，并补充状态提示。3. 版本升级至 1.2.7，同步云端最新安装包。",
   "platforms": {
     "windows-x64": {
-      "url": "https://moiplayer.tbaosearch.asia/download/moying-player-setup-1.2.6.exe",
-      "size": 82425769,
-      "sha512": "2be21672408b60d025dfb01d03362a195b8b048a7d01a1f1f301cba11783bf3313b4377a0a3fead368653ae4372767f614056f1578238f4996e5635816268398"
+      "url": "https://moiplayer.tbaosearch.asia/download/moying-player-setup-1.2.7.exe",
+      "size": 82425606,
+      "sha512": "da2cc64169d84d33006b612e08a2bd535afc89fb34b719dc6617f69ec9ae5a74fd0fa8e78a46d378de2eb83dc5e06a750ee434c107a61b21336e5727c68a6201"
     }
   }
 }
